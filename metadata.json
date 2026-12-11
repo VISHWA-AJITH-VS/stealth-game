@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Heist — Leo Studios",
+  "description": "A 2D side-scrolling sandbox stealth-heist game with 100 multi-path infiltration missions, circuit hacking, intelligent enemy AI, an upgradeable underground hideout, gadgets, and dynamic noir audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
